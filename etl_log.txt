@@ -1,0 +1,192 @@
+
+======================================================================
+ STOCK ETL PIPELINE - STARTING
+======================================================================
+Start Time: 2026-02-19 11:29:12
+
+============================================================
+PHASE 1: EXTRACTION
+============================================================
+Starting extraction for 503 stocks...
+ Extraction complete. Backup saved to: backups/sp500_extract_20260219_113032.csv
+transformation complete! final records:63342
+ Transformed data saved: transformed/sp500_transformed_20260219_113034.csv
+Ready for SQL Server!
+
+============================================================
+PHASE 3: LOADING
+============================================================
+loading sp500_transformed_20260219_113034.csv
+loaded 63342 rows from sp500_transformed_20260219_113034.csv
+Successfully connected to MySQL database
+ Inserted 1000/63342 records
+ Inserted 2000/63342 records
+ Inserted 3000/63342 records
+ Inserted 4000/63342 records
+ Inserted 5000/63342 records
+ Inserted 6000/63342 records
+ Inserted 7000/63342 records
+ Inserted 8000/63342 records
+ Inserted 9000/63342 records
+ Inserted 10000/63342 records
+ Inserted 11000/63342 records
+ Inserted 12000/63342 records
+ Inserted 13000/63342 records
+ Inserted 14000/63342 records
+ Inserted 15000/63342 records
+ Inserted 16000/63342 records
+ Inserted 17000/63342 records
+ Inserted 18000/63342 records
+ Inserted 19000/63342 records
+ Inserted 20000/63342 records
+ Inserted 21000/63342 records
+ Inserted 22000/63342 records
+ Inserted 23000/63342 records
+ Inserted 24000/63342 records
+ Inserted 25000/63342 records
+ Inserted 26000/63342 records
+ Inserted 27000/63342 records
+ Inserted 28000/63342 records
+ Inserted 29000/63342 records
+ Inserted 30000/63342 records
+ Inserted 31000/63342 records
+ Inserted 32000/63342 records
+ Inserted 33000/63342 records
+ Inserted 34000/63342 records
+ Inserted 35000/63342 records
+ Inserted 36000/63342 records
+ Inserted 37000/63342 records
+ Inserted 38000/63342 records
+ Inserted 39000/63342 records
+ Inserted 40000/63342 records
+ Inserted 41000/63342 records
+ Inserted 42000/63342 records
+ Inserted 43000/63342 records
+ Inserted 44000/63342 records
+ Inserted 45000/63342 records
+ Inserted 46000/63342 records
+ Inserted 47000/63342 records
+ Inserted 48000/63342 records
+ Inserted 49000/63342 records
+ Inserted 50000/63342 records
+ Inserted 51000/63342 records
+ Inserted 52000/63342 records
+ Inserted 53000/63342 records
+ Inserted 54000/63342 records
+ Inserted 55000/63342 records
+ Inserted 56000/63342 records
+ Inserted 57000/63342 records
+ Inserted 58000/63342 records
+ Inserted 59000/63342 records
+ Inserted 60000/63342 records
+ Inserted 61000/63342 records
+ Inserted 62000/63342 records
+ Inserted 63000/63342 records
+ Inserted 63342/63342 records
+
+ successfully inserted 63342 records into MySQL
+total no.of rows in stock_data table are 63831
+ Database connection closed
+
+======================================================================
+ ETL PIPELINE COMPLETED SUCCESSFULLY!
+======================================================================
+End Time: 2026-02-19 11:30:54
+Total Duration: 0:01:41.562994
+======================================================================
+
+======================================================================
+ STOCK ETL PIPELINE - STARTING
+======================================================================
+Start Time: 2026-02-20 12:26:01
+
+============================================================
+PHASE 1: EXTRACTION
+============================================================
+Starting extraction for 503 stocks...
+ Extraction complete. Backup saved to: backups/sp500_extract_20260220_122759.csv
+transformation complete! final records:63336
+ Transformed data saved: transformed/sp500_transformed_20260220_122800.csv
+Ready for SQL Server!
+
+============================================================
+PHASE 3: LOADING
+============================================================
+loading sp500_transformed_20260220_122800.csv
+loaded 63336 rows from sp500_transformed_20260220_122800.csv
+Successfully connected to MySQL database
+ Inserted 1000/63336 records
+ Inserted 2000/63336 records
+ Inserted 3000/63336 records
+ Inserted 4000/63336 records
+ Inserted 5000/63336 records
+ Inserted 6000/63336 records
+ Inserted 7000/63336 records
+ Inserted 8000/63336 records
+ Inserted 9000/63336 records
+ Inserted 10000/63336 records
+ Inserted 11000/63336 records
+ Inserted 12000/63336 records
+ Inserted 13000/63336 records
+ Inserted 14000/63336 records
+ Inserted 15000/63336 records
+ Inserted 16000/63336 records
+ Inserted 17000/63336 records
+ Inserted 18000/63336 records
+ Inserted 19000/63336 records
+ Inserted 20000/63336 records
+ Inserted 21000/63336 records
+ Inserted 22000/63336 records
+ Inserted 23000/63336 records
+ Inserted 24000/63336 records
+ Inserted 25000/63336 records
+ Inserted 26000/63336 records
+ Inserted 27000/63336 records
+ Inserted 28000/63336 records
+ Inserted 29000/63336 records
+ Inserted 30000/63336 records
+ Inserted 31000/63336 records
+ Inserted 32000/63336 records
+ Inserted 33000/63336 records
+ Inserted 34000/63336 records
+ Inserted 35000/63336 records
+ Inserted 36000/63336 records
+ Inserted 37000/63336 records
+ Inserted 38000/63336 records
+ Inserted 39000/63336 records
+ Inserted 40000/63336 records
+ Inserted 41000/63336 records
+ Inserted 42000/63336 records
+ Inserted 43000/63336 records
+ Inserted 44000/63336 records
+ Inserted 45000/63336 records
+ Inserted 46000/63336 records
+ Inserted 47000/63336 records
+ Inserted 48000/63336 records
+ Inserted 49000/63336 records
+ Inserted 50000/63336 records
+ Inserted 51000/63336 records
+ Inserted 52000/63336 records
+ Inserted 53000/63336 records
+ Inserted 54000/63336 records
+ Inserted 55000/63336 records
+ Inserted 56000/63336 records
+ Inserted 57000/63336 records
+ Inserted 58000/63336 records
+ Inserted 59000/63336 records
+ Inserted 60000/63336 records
+ Inserted 61000/63336 records
+ Inserted 62000/63336 records
+ Inserted 63000/63336 records
+ Inserted 63336/63336 records
+
+ successfully inserted 63336 records into MySQL
+total no.of rows in stock_data table are 64334
+ Database connection closed
+
+======================================================================
+ ETL PIPELINE COMPLETED SUCCESSFULLY!
+======================================================================
+End Time: 2026-02-20 12:28:14
+Total Duration: 0:02:13.753229
+======================================================================
